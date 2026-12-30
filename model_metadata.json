@@ -1,0 +1,69 @@
+{
+    "project_name": "Air Quality Classification",
+    "model_name": "Random Forest",
+    "target": "Air Quality",
+    "features": [
+        "Temperature",
+        "Humidity",
+        "PM2.5",
+        "PM10",
+        "NO2",
+        "SO2",
+        "CO",
+        "Proximity_to_Industrial_Areas",
+        "Population_Density"
+    ],
+    "classes": [
+        "Good",
+        "Hazardous",
+        "Moderate",
+        "Poor"
+    ],
+    "feature_info": {
+        "Temperature": {
+            "min": 13.4,
+            "max": 58.6,
+            "default": 29.0
+        },
+        "Humidity": {
+            "min": 36.0,
+            "max": 128.1,
+            "default": 69.8
+        },
+        "PM2.5": {
+            "min": 0.0,
+            "max": 295.0,
+            "default": 12.0
+        },
+        "PM10": {
+            "min": 0.1,
+            "max": 315.8,
+            "default": 21.6
+        },
+        "NO2": {
+            "min": 8.5,
+            "max": 64.9,
+            "default": 25.2
+        },
+        "SO2": {
+            "min": 0.0,
+            "max": 44.9,
+            "default": 7.9
+        },
+        "CO": {
+            "min": 0.65,
+            "max": 3.72,
+            "default": 1.42
+        },
+        "Proximity_to_Industrial_Areas": {
+            "min": 2.5,
+            "max": 25.2,
+            "default": 7.9
+        },
+        "Population_Density": {
+            "min": 188.0,
+            "max": 957.0,
+            "default": 496.0
+        }
+    }
+}
